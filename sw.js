@@ -8,7 +8,7 @@
    Speicher (Name beginnt mit "vorix-jump-"). Fremde Speicher nie anfassen!
    ===================================================================== */
 
-const SPIEL = 'vorix-jump-spiel-4';      // 4 = neue Grafik und Schutzregeln, 08.10.2026
+const SPIEL = 'vorix-jump-spiel-5';      // 5 = Anmelde-Programm mit festem Fingerabdruck, 30.12.2026
 // (3 = Start-Fenster Konto/Gast)
 const SCHRIFT = 'vorix-jump-schrift-1';  // Schriftarten
 const DATEIEN = ['./', './index.html', './manifest.json', './vorix-logo-hell.png',
